@@ -1,8 +1,22 @@
 {
   "version": 1,
   "sourceUrl": "https://anthonyjeselnik.com/the-jeselnik-book-club",
-  "lastCheckedAt": "2026-12-31T22:54:59.855Z",
+  "lastCheckedAt": "2027-01-01T22:58:25.317Z",
   "picks": [
+    {
+      "id": "jeselnik-2027-01",
+      "month": "2027-01",
+      "isbn13": "9780226770994",
+      "bookshopUrl": "https://bookshop.org/a/122208/9780226770994",
+      "title": "The Hunter",
+      "authors": [
+        "Donald E. Westlake"
+      ],
+      "description": "\"Parker is enlisted by the mob to knock off an island casino guarded by speedboats and heavies, forty miles from the Texas coast.\" --Publisher.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/1365538-L.jpg",
+      "openLibraryKey": "/works/OL1814954W",
+      "metadataUrl": "https://openlibrary.org/works/OL1814954W"
+    },
     {
       "id": "jeselnik-2026-12",
       "month": "2026-12",
@@ -15,7 +29,8 @@
       "description": "",
       "coverUrl": "https://covers.openlibrary.org/b/id/14642679-L.jpg",
       "openLibraryKey": "/works/OL37583854W",
-      "metadataUrl": "https://openlibrary.org/works/OL37583854W"
+      "metadataUrl": "https://openlibrary.org/works/OL37583854W",
+      "discussionUrl": "https://www.youtube.com/watch?v=WJSZp6YQK8w"
     },
     {
       "id": "jeselnik-2026-11",
